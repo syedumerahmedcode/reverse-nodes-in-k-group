@@ -40,6 +40,14 @@ public class App {
         node4.next = node5; // 4 -> 5
         System.out.println("The given list is:");
         printList(list);
+        int k = 2;
+        System.out.println("And the value of k is:" + k);
+        Solution solution = new Solution();
+        ListNode result = solution.reverseKGroup(list, k);
+
+        System.out.println("The result list is:");
+        printList(result);
+
     }
 
     public static void printReverse(ListNode head) {
